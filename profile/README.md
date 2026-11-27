@@ -4,10 +4,10 @@ Red - 企業の業務プロセス・フローを再定義し、再設計し、�
 
 ## Technical Areas
 
-- AX コンサルティング / AI Transformation
-- 事業開発コンサルティング / Consulting
-- マーケティング / Marketing
-- クリエイティブ / Creative
+- AI Transformation / AX コンサルティング
+- Consulting / 事業開発コンサルティング
+- Marketing / マーケティング
+- Creative / クリエイティブ
 
 ## Links
 
