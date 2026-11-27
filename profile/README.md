@@ -11,6 +11,6 @@ Red - 企業の業務プロセス・フローを再定義し、再設計し、�
 
 ## Links
 
-- [Corporate Website]([https://example.com](https://red-jp.com/)
+- [Corporate Website](https://red-jp.com/)
 - [Tech Blog](https://zenn.dev/p/red_tech_blog)
 
